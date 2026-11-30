@@ -7,3 +7,8 @@ Food ID: F102
 Food Name: Caesar Salad
 Category: Starter
 Price: $7.50
+
+Food ID: F103
+Food Name: Alfredo Pasta
+Category: Main Course
+Price: $11.50
