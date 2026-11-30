@@ -1,0 +1,9 @@
+Food ID: F101
+Food Name: Margherita Pizza
+Category: Main Course
+Price: $12.99
+
+Food ID: F102
+Food Name: Caesar Salad
+Category: Starter
+Price: $7.50
